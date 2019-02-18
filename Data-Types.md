@@ -14,7 +14,7 @@ The following operators can be used to compare with a number:
 ==, !=, >, >=, <, <=
 ```
 #### Stdlib functions
-The following functions can be used to operate on functions
+The following functions can be used to operate on numbers:
 - math.add(...)
 - math.sub(lhs, rhs)
 - math.prod(...)
@@ -30,7 +30,7 @@ This is equivalent to the java `Boolean` class and represents a logical *true* o
 #### Samples
 ```
 true != FALSE
-
+```
 #### Parsing
 `true` or `false` without quotes ignoring case
 
@@ -46,3 +46,31 @@ The following `!` unary operator can be used exclusively with boolean type only.
 ```
 true == !false
 ```
+
+### String
+This is equivalent to a java `String` object and is used to represent strings in expressions.
+
+#### Samples
+```
+str.len("Hello") == 5
+"Something" != "Nothing"
+```
+
+#### Parsing
+Quoted alphanumeric sequence of characters containing punctuations can be used to represent strings on both LHS and RHS.
+
+#### Comparison operators
+The following operators can be used to compare with strings:
+```
+==
+!=
+```
+#### Stdlib functions
+The following functions can be used to operate on strings:
+- str.len
+- str.lower
+- str.upper
+- str.substr
+
+## Object
+Object class is used to represent an evaluated Json node. It cannot be provided by an user as a part of an expression and is created only during evaluation time from provided Json.
