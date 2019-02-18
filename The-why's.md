@@ -1,9 +1,4 @@
 # Why Hope?
-Predicate based rules are a much needed component of many runtime decision making systems.Let's take a few examples:
-- A communication system that selects wire templates based on payload
-- An offer disbursal system that selects offers based on transaction details payload
-- A traffic router that selects upstream nodes based on request payload
-
 For a while I have continued to develop the [json-rules](https://github.com/santanusinha/json-rules) project and it is battle-tested in production over billions and billions of evaluations. However, as the evaluation criterion grow bigger and deeper, there is a need for brevity and more performance.
 
 Hope is a step towards that direction.
