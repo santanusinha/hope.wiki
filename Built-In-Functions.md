@@ -5,6 +5,8 @@ Hope provides a bunch of functions by default for use in Hope expressions.
 - `arr.contains_any([lhsArray], [rhsArray])` - `true` BooleanValue if lhsArray contains any elements of rhsArray.
 - `arr.in(lhs, [rhsArray])` - `true` BooleanValue if lhs (core type/object) is present in rhsArray.
 - `arr.not_in(lhs, [rhsArray])` - `true` BooleanValue if lhs (core type/object) is not present in rhsArray.
+- `arr.is_empty(array)` - `true` BooleanValue is array is empty
+- `arr.len(array)` - NumericValue length of the array
 
 ## Math functions
 - `math.add(num...)` - Sum NumericValue of all provdided numbers
@@ -21,7 +23,8 @@ Hope provides a bunch of functions by default for use in Hope expressions.
 - `str.len(str)` - NumericValue length of provided string
 - `str.lower(str)` - Lower case StringValue of provided string
 - `str.upper(str)` - Upper case StringValue of provided string
-- `str.substr(str, beginInclusive, endExclusive)` - Substring StringValue of provided string that starts at beginInclusive and ends before endExclusive
+- `str.substr(str, beginInclusive[, endExclusive])` - Substring StringValue of provided string that starts at beginInclusive and ends before endExclusive or the end of the string if endExclusive is not provided.
+- `str.match(regex, str)` - `true` BooleanValue is regex matches str
 
 # Json path functions
 - `path.exists(path)` - `true` BooleanValue if path exists in provided json
