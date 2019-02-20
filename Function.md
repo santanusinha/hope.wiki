@@ -20,6 +20,8 @@ The following details will come in handy when trying to implement a function:
 - A function can accept zero or more parameters of [Value](https://github.com/santanusinha/hope/wiki/Value) type. What this means that core data types, arrays, json-paths and function calls can be passed as parameters to a function.
 - Implementors can use static functions in `Converter` class to get evaluated values of parameters. **Never** assume that a value will not be evaluated at runtime.
 - A function *must* return a subclass of `Value` as response.
+- Variable number of arguments are supported. This can be used to implement functions like math.sum(...) or math.prod(...). If a variable type param is used, the function implementation class *must* have only one argument of variable type. Check implementation of `math.sum()` in Sum.java to see example.
+- Overloading of cuntions is achieved by having multiple constructors with differing number of arguments. See implementation of `str.substr` in SubStr.java to see this in action.
 - Hope will instantiate a copy of the function per eval, it is advisable to not use mutable statics members in the implementation code to keep everything thread safe
 
 ### Sample custom function
