@@ -11,5 +11,5 @@ The following derived types are important:
 
 **Note**
 
-From Version 1.1.0 Hope supports JSON Pointers [RFC](https://datatracker.ietf.org/doc/html/rfc6901). This is standards compliant than json paths and much more performant (at least 2x) than most Json path implementations. As such Json Path support would be removed in a future version of Hope. All new code should use Json Pointers and _not_ json paths.
+From Version 1.1.0 Hope supports JSON Pointers ([RFC](https://datatracker.ietf.org/doc/html/rfc6901)). Pointers fit better for the use-case, are more standardized and  much more performant than most Json path implementations. As such Json Path support would be removed in a future version of Hope. All new code should use Json Pointers and _not_ json paths.
 
