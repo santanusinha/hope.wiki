@@ -27,7 +27,10 @@ Hope provides a bunch of functions by default for use in Hope expressions.
 - `str.match(regex, str)` - `true` BooleanValue is regex matches str
 
 # Json path functions
-- `path.exists(path)` - `true` BooleanValue if path exists in provided json
+- `path.exists(path)` - `true` BooleanValue if field for the given path exists in provided json
+
+# Json pointer functions
+- `pointer.exists(pointer)` - `true` BooleanValue if field for the given pointer exists in provided json
 
 # System functions
 - `sys.epoch()` - Epoch value milliseconds as NumericValue

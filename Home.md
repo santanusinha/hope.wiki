@@ -15,7 +15,7 @@ Hope tries to solve for this by providing a small expression language and evalua
 - [Expressions](https://github.com/santanusinha/hope/wiki/Expressions)
 - [Data Types](https://github.com/santanusinha/hope/wiki/Data-Types)
 - [Value](https://github.com/santanusinha/hope/wiki/Value)
-- [Json Path](https://github.com/santanusinha/hope/wiki/Json-path)
+- [Json Pointer and Path](https://github.com/santanusinha/hope/wiki/Json-path)
 - [Function](https://github.com/santanusinha/hope/wiki/Function)
 - [Built-in functions](https://github.com/santanusinha/hope/wiki/Built-In-Functions)
 - [The Why's](https://github.com/santanusinha/hope/wiki/The-why's)

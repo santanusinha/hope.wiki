@@ -52,8 +52,8 @@ This is equivalent to a java `String` object and is used to represent strings in
 
 #### Samples
 ```
-str.len("Hello") == 5
-"Something" != "Nothing"
+str.len('Hello') == 5
+'Something' != 'Nothing'
 ```
 
 #### Parsing

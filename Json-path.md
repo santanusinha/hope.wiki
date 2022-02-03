@@ -1,11 +1,20 @@
-Values or part of values or parameters to functions in the LHS and RHS of expressions can be evaluated from json paths. The path is used to extract the actual values from the json node being passed to Hope during evaluation.
+Values or part of values or parameters to functions in the LHS and RHS of expressions can be evaluated from json pointers or paths. The pointer or path is used to extract the actual values from the json node being passed to Hope during evaluation.
+
 
 ```
         final ObjectMapper mapper = new ObjectMapper();
         final JsonNode node = mapper.readTree("{ \"lhs\" : 94, \"rhs\" : 97 }");
-        Assert.assertTrue(
+        Assert.assertTrue( //Using Json Pointer
             HopeLangParser.builder()
                 .build()
-                .evaluate(""\"$.lhs\" < \"$.rhs\"", node));
+                .evaluate("'/lhs' < '/rhs'", node));
+        Assert.assertTrue( //Using json path
+            HopeLangParser.builder()
+                .build()
+                .evaluate("'$.lhs' < '$.rhs'", node));
 ```
-In the above example the hope expression `"$.lhs" < "$.rhs"` evaluates to true as `$.lhs` evaluates to 94 and `$.rhs` evaluates to 97 from the eval time json `{ "lhs" : 94, "rhs" : 97 }`.
+In the above example the hope expression `'/lhs' < '/rhs'` or `'$.lhs' < '$.rhs'` evaluates to true as `/lhs` or `$.lhs` evaluates to 94 and `/rhs` or `$.rhs` evaluates to 97 from the eval time json `{ "lhs" : 94, "rhs" : 97 }`.
+
+**Note
+
+From Version 1.1.0 Hope supports JSON Pointers [RFC](https://datatracker.ietf.org/doc/html/rfc6901). This is standards compliant than json paths and much more performant (at least 2x) than most Json path implementations. As such Json Path support would be removed in a future verison of Hope. All new code should use Json Pointers and _not_ json paths.
