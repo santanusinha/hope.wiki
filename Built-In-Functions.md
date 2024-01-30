@@ -37,15 +37,15 @@ Hope provides a bunch of functions by default for use in Hope expressions.
 
 # Date functions
 - `date.now()` - Current time in epoch milliseconds as NumericValue
-- `date.secondOfMinute()` - The current second as NumericValue of the minute (value between 0-59)
-- `date.minuteOfHour()` - The current minute as NumericValue of the hour (value between 0-59)
-- `date.hourOfDay()` - The current hour as NumericValue of the day (value between 0-24)
-- `date.dayOfWeek()` - The current day as NumericValue of the week (value between 1-7 where 1=MONDAY; 2=TUESDAY; ... 6=SATURDAY; 7=SUNDAY)
-- `date.dayOfMonth()` - The current day as NumericValue of the month (value between 1-31) 
-- `date.dayOfYear()` - The current day as NumericValue of the year (value between 1-366) 
-- `date.weekOfMonth()` - The current week as NumericValue of the month (value between 1-5) 
-- `date.weekOfYear()` - The current week as NumericValue of the year (value between 1-53) 
-- `date.monthOfYear()` - The current month as NumericValue of the year (value between 1-12) 
+- `date.second_of_minute()` - The current second as NumericValue of the minute (value between 0-59)
+- `date.minute_of_hour()` - The current minute as NumericValue of the hour (value between 0-59)
+- `date.hour_of_day()` - The current hour as NumericValue of the day (value between 0-24)
+- `date.day_of_week()` - The current day as NumericValue of the week (value between 1-7 where 1=MONDAY; 2=TUESDAY; ... 6=SATURDAY; 7=SUNDAY)
+- `date.day_of_month()` - The current day as NumericValue of the month (value between 1-31) 
+- `date.day_of_year()` - The current day as NumericValue of the year (value between 1-366) 
+- `date.week_of_month()` - The current week as NumericValue of the month (value between 1-5) 
+- `date.week_of_year()` - The current week as NumericValue of the year (value between 1-53) 
+- `date.month_of_year()` - The current month as NumericValue of the year (value between 1-12) 
 - `date.year()` - The current year as NumericValue (like 2024)
 
 
